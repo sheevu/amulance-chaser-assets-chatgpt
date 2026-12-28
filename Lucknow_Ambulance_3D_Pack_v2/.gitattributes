@@ -1,0 +1,3 @@
+# Stored as normal git files (each is under 2 MB), not Git LFS
+*.glb -filter -diff -merge -text
+*.fbx -filter -diff -merge -text

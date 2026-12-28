@@ -1,0 +1,2918 @@
+[
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Police_01",
+  "tris": 7068,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#b39a5f",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#5a2a1c",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Police_Lady_01",
+  "tris": 7620,
+  "width": 0.55,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#b39a5f",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Police_Traffic_01",
+  "tris": 6694,
+  "width": 0.76,
+  "height": 1.7,
+  "length": 0.34,
+  "colors": [
+   "#f4f4f0",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Police_Inspector_01",
+  "tris": 7108,
+  "width": 0.67,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#b39a5f",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#5a2a1c",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Police_HomeGuard_01",
+  "tris": 6956,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.3,
+  "colors": [
+   "#b39a5f",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Security_01",
+  "tris": 6828,
+  "width": 0.59,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#1f4fb8",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Security_Hospital_01",
+  "tris": 6408,
+  "width": 0.59,
+  "height": 1.7,
+  "length": 0.3,
+  "colors": [
+   "#34363d",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c8cdd4",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Security_Lady_01",
+  "tris": 7396,
+  "width": 0.54,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#1c2a55",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#1f4fb8",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Security_Gate_01",
+  "tris": 6876,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.38,
+  "colors": [
+   "#1c2a55",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Security_Bouncer_01",
+  "tris": 6692,
+  "width": 0.78,
+  "height": 1.7,
+  "length": 0.34,
+  "colors": [
+   "#24252b",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#1b1c21",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Driver_01",
+  "tris": 6944,
+  "width": 0.59,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#b39a5f",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#8c2f22",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Driver_ChachaTurbo_01",
+  "tris": 7304,
+  "width": 0.64,
+  "height": 1.7,
+  "length": 0.35,
+  "colors": [
+   "#7a5638",
+   "#5a3418",
+   "#bd7c4f",
+   "#e9dfc6",
+   "#15161a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Driver_RajuRapid_01",
+  "tris": 6416,
+  "width": 0.63,
+  "height": 1.7,
+  "length": 0.31,
+  "colors": [
+   "#2b5c99",
+   "#d9d9d4",
+   "#f4f4f0",
+   "#c9c9c4",
+   "#15161a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Driver_Lady_01",
+  "tris": 7432,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#1c2a55",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#f4f4f0",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Driver_AutoWala_01",
+  "tris": 6544,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#3a3b40",
+   "#5a3418",
+   "#bd7c4f",
+   "#8fb1cf",
+   "#15161a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Paramedic_01",
+  "tris": 6636,
+  "width": 0.67,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#1c2a55",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#f4f4f0",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Doctor_Simran_01",
+  "tris": 6564,
+  "width": 0.62,
+  "height": 1.7,
+  "length": 0.34,
+  "colors": [
+   "#f4f4f0",
+   "#d9d9d4",
+   "#c9c9c4",
+   "#15161a",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Doctor_01",
+  "tris": 6960,
+  "width": 0.59,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#23252e",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#a9bacb",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Nurse_01",
+  "tris": 6640,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.36,
+  "colors": [
+   "#d89a6c",
+   "#d9d9d4",
+   "#f4f4f0",
+   "#c9c9c4",
+   "#15161a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_WardBoy_01",
+  "tris": 6160,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.31,
+  "colors": [
+   "#1d4788",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#2459a6",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Doctor_KGMU_01",
+  "tris": 6836,
+  "width": 0.59,
+  "height": 1.7,
+  "length": 0.33,
+  "colors": [
+   "#23252e",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#cfd9e6",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Nurse_KGMU_01",
+  "tris": 6480,
+  "width": 0.55,
+  "height": 1.7,
+  "length": 0.36,
+  "colors": [
+   "#3f8ac0",
+   "#d9d9d4",
+   "#f4f4f0",
+   "#c9c9c4",
+   "#4f9fd6",
+   "#15161a"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Patient_01",
+  "tris": 3552,
+  "width": 0.68,
+  "height": 0.3,
+  "length": 1.75,
+  "colors": [
+   "#9fd3d0",
+   "#7fbab8",
+   "#bd7c4f",
+   "#2a170d",
+   "#1b130f",
+   "#cdeefa"
+  ],
+  "parts": [
+   "Torso",
+   "Leg_R",
+   "Arm_R",
+   "Leg_L",
+   "Arm_L",
+   "Head",
+   "Blanket"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Animal_Cow_01",
+  "tris": 2436,
+  "width": 0.77,
+  "height": 1.9,
+  "length": 2.24,
+  "colors": [
+   "#f1ede4",
+   "#232124",
+   "#2b2320",
+   "#d99a8f",
+   "#d9a08f",
+   "#15161a"
+  ],
+  "parts": [
+   "Body",
+   "Leg_FR",
+   "Leg_RR",
+   "Leg_FL",
+   "Leg_RL",
+   "Head",
+   "Tail"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Public_Man_01",
+  "tris": 5940,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.31,
+  "colors": [
+   "#355d91",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#8aa63a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Public_Woman_01",
+  "tris": 6324,
+  "width": 0.56,
+  "height": 1.7,
+  "length": 0.37,
+  "colors": [
+   "#d89a6c",
+   "#5a3418",
+   "#d6356b",
+   "#15161a",
+   "#c9ccd1",
+   "#8d9298"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Public_Youth_01",
+  "tris": 6136,
+  "width": 0.6,
+  "height": 1.7,
+  "length": 0.32,
+  "colors": [
+   "#2f3440",
+   "#d9d9d4",
+   "#f4f4f0",
+   "#c9c9c4",
+   "#c8412f",
+   "#15161a"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Public_Vendor_01",
+  "tris": 6152,
+  "width": 0.57,
+  "height": 1.7,
+  "length": 0.35,
+  "colors": [
+   "#8a6a46",
+   "#5a3418",
+   "#9b603c",
+   "#f0e6d2",
+   "#15161a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "01_Characters",
+  "name": "CHR_Public_Rider_01",
+  "tris": 6076,
+  "width": 0.58,
+  "height": 1.7,
+  "length": 0.34,
+  "colors": [
+   "#2c4c80",
+   "#26262a",
+   "#15161a",
+   "#77777e",
+   "#a8905a",
+   "#c9ccd1"
+  ],
+  "parts": [
+   "Leg_R",
+   "Leg_L",
+   "Torso",
+   "Arm_R",
+   "Arm_L",
+   "Head"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_Core",
+  "tris": 13362,
+  "width": 2.53,
+  "height": 2.52,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#f2f3f0",
+   "#8d9298",
+   "#2f6fc4",
+   "#aeb4bd",
+   "#dde0e2"
+  ],
+  "parts": [
+   "Body",
+   "Door_Side",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_KGMU",
+  "tris": 13486,
+  "width": 2.34,
+  "height": 2.33,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#f2f3f0",
+   "#8d9298",
+   "#2f6fc4",
+   "#aeb4bd",
+   "#dde0e2"
+  ],
+  "parts": [
+   "Body",
+   "Door_Side",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Bus_City_01",
+  "tris": 8566,
+  "width": 2.93,
+  "height": 3.14,
+  "length": 9.5,
+  "colors": [
+   "#1f62b5",
+   "#2b2d33",
+   "#1d3550",
+   "#f2f3f0",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Metro_Train_01",
+  "tris": 4026,
+  "width": 2.92,
+  "height": 3.71,
+  "length": 20.3,
+  "colors": [
+   "#d9dde2",
+   "#2b2d33",
+   "#c9302c",
+   "#1d3550",
+   "#9aa1ab",
+   "#3a3d44"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Police_SUV_01",
+  "tris": 8944,
+  "width": 2.33,
+  "height": 2.11,
+  "length": 4.6,
+  "colors": [
+   "#f2f3f0",
+   "#1d3550",
+   "#777b82",
+   "#2b2d33",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Car_SUV_01",
+  "tris": 8584,
+  "width": 2.33,
+  "height": 1.98,
+  "length": 4.6,
+  "colors": [
+   "#eef0ee",
+   "#1d3550",
+   "#777b82",
+   "#2b2d33",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_Rescue",
+  "tris": 14342,
+  "width": 2.62,
+  "height": 2.79,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#e8651a",
+   "#1d3550",
+   "#5f8fb8",
+   "#15161a",
+   "#444850"
+  ],
+  "parts": [
+   "Body",
+   "LightBar",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "Spare"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_Offroad4x4",
+  "tris": 14342,
+  "width": 2.62,
+  "height": 2.79,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#3f6b33",
+   "#1d3550",
+   "#5f8fb8",
+   "#15161a",
+   "#444850"
+  ],
+  "parts": [
+   "Body",
+   "LightBar",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "Spare"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_ICU",
+  "tris": 14318,
+  "width": 2.53,
+  "height": 2.61,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#f2f3f0",
+   "#8d9298",
+   "#2f6fc4",
+   "#aeb4bd",
+   "#dde0e2"
+  ],
+  "parts": [
+   "Body",
+   "Door_Side",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_City",
+  "tris": 13482,
+  "width": 2.34,
+  "height": 2.33,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#f2f3f0",
+   "#8d9298",
+   "#2f6fc4",
+   "#aeb4bd",
+   "#dde0e2"
+  ],
+  "parts": [
+   "Body",
+   "Door_Side",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_Electric",
+  "tris": 13362,
+  "width": 2.53,
+  "height": 2.52,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#f2f3f0",
+   "#8d9298",
+   "#2f6fc4",
+   "#aeb4bd",
+   "#dde0e2"
+  ],
+  "parts": [
+   "Body",
+   "Door_Side",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_TraumaRig",
+  "tris": 9840,
+  "width": 2.1,
+  "height": 1.51,
+  "length": 4.6,
+  "colors": [
+   "#1a1b20",
+   "#2b2d33",
+   "#1d3550",
+   "#c3c7cd",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Ambulance_Bike",
+  "tris": 4460,
+  "width": 0.82,
+  "height": 1.75,
+  "length": 2.2,
+  "colors": [
+   "#1d1e22",
+   "#0e0f12",
+   "#c3c7cd",
+   "#55585f",
+   "#e4e6ea",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_R"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Police_Car_01",
+  "tris": 8990,
+  "width": 2.14,
+  "height": 1.57,
+  "length": 4.3,
+  "colors": [
+   "#f2f3f0",
+   "#2b2d33",
+   "#1d3550",
+   "#c3c7cd",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "LightBar"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Police_Jeep_01",
+  "tris": 13998,
+  "width": 2.62,
+  "height": 2.79,
+  "length": 5.0,
+  "colors": [
+   "#2b2d33",
+   "#1d2f63",
+   "#1d3550",
+   "#5f8fb8",
+   "#15161a",
+   "#444850"
+  ],
+  "parts": [
+   "Body",
+   "LightBar",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR",
+   "Spare"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Auto_GreenYellow",
+  "tris": 6992,
+  "width": 1.58,
+  "height": 2.06,
+  "length": 2.65,
+  "colors": [
+   "#23844a",
+   "#2b2d33",
+   "#f5c518",
+   "#5f8fb8",
+   "#15161a",
+   "#1d3550"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Auto_BlackYellow",
+  "tris": 6992,
+  "width": 1.58,
+  "height": 2.06,
+  "length": 2.65,
+  "colors": [
+   "#202126",
+   "#2b2d33",
+   "#f5c518",
+   "#5f8fb8",
+   "#15161a",
+   "#1d3550"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_ERickshaw_01",
+  "tris": 5426,
+  "width": 1.52,
+  "height": 2.12,
+  "length": 2.75,
+  "colors": [
+   "#2b2d33",
+   "#1f5fb0",
+   "#2e8b57",
+   "#c3c7cd",
+   "#a9d3ea",
+   "#8c4a2f"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_CycleRickshaw_01",
+  "tris": 3588,
+  "width": 1.12,
+  "height": 1.79,
+  "length": 2.3,
+  "colors": [
+   "#1d1e22",
+   "#c3c7cd",
+   "#2b2d33",
+   "#b8322a",
+   "#8c4a2f",
+   "#f5c518"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Bike_Scooter_01",
+  "tris": 4282,
+  "width": 0.88,
+  "height": 1.48,
+  "length": 2.0,
+  "colors": [
+   "#1d1e22",
+   "#0e0f12",
+   "#c3c7cd",
+   "#55585f",
+   "#e4e6ea",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_R"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Bike_Motorcycle_01",
+  "tris": 4082,
+  "width": 0.87,
+  "height": 1.46,
+  "length": 2.2,
+  "colors": [
+   "#1d1e22",
+   "#0e0f12",
+   "#c3c7cd",
+   "#55585f",
+   "#e4e6ea",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_F",
+   "Wheel_R"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Car_Sedan_01",
+  "tris": 8588,
+  "width": 2.14,
+  "height": 1.43,
+  "length": 4.3,
+  "colors": [
+   "#d9dde2",
+   "#2b2d33",
+   "#1d3550",
+   "#c3c7cd",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "02_Vehicles",
+  "name": "VEH_Car_Hatchback_01",
+  "tris": 8588,
+  "width": 1.94,
+  "height": 1.3,
+  "length": 3.9,
+  "colors": [
+   "#3f9c9a",
+   "#2b2d33",
+   "#1d3550",
+   "#c3c7cd",
+   "#fff3c4",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body",
+   "Wheel_FL",
+   "Wheel_FR",
+   "Wheel_RL",
+   "Wheel_RR"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_KGMU_Building_01",
+  "tris": 11036,
+  "width": 26.6,
+  "height": 15.7,
+  "length": 10.95,
+  "colors": [
+   "#e9e8e2",
+   "#c9cbc6",
+   "#5d6670",
+   "#4e7fa8",
+   "#d6d8d4",
+   "#33485c"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_KGMU_Gate_01",
+  "tris": 2296,
+  "width": 11.6,
+  "height": 6.9,
+  "length": 1.15,
+  "colors": [
+   "#e9e8e2",
+   "#8d9298",
+   "#ffd98a",
+   "#2b2d33",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body",
+   "Gate_R",
+   "Gate_L"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Govt_Billboard_04",
+  "tris": 672,
+  "width": 6.6,
+  "height": 7.0,
+  "length": 1.37,
+  "colors": [
+   "#6e747c",
+   "#2b2d33",
+   "#8d9298",
+   "#ff9933",
+   "#ffffff",
+   "#138808"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Billboard_GreenCorridor",
+  "tris": 162,
+  "width": 3.6,
+  "height": 3.7,
+  "length": 0.29,
+  "colors": [
+   "#2b2d33",
+   "#38b24a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Metro_Viaduct_01",
+  "tris": 1216,
+  "width": 5.08,
+  "height": 10.85,
+  "length": 20.0,
+  "colors": [
+   "#b9bcb8",
+   "#c4c6c2",
+   "#6e747c",
+   "#5c5f66",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Flyover_Segment_01",
+  "tris": 3272,
+  "width": 9.05,
+  "height": 6.62,
+  "length": 14.0,
+  "colors": [
+   "#b9bcb8",
+   "#4a4b50",
+   "#eeeeea",
+   "#f5c518",
+   "#15161a",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Flyover_Broken_01",
+  "tris": 4292,
+  "width": 9.05,
+  "height": 6.62,
+  "length": 15.01,
+  "colors": [
+   "#b9bcb8",
+   "#4a4b50",
+   "#eeeeea",
+   "#f5c518",
+   "#15161a",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Stadium_01",
+  "tris": 3816,
+  "width": 24.0,
+  "height": 9.95,
+  "length": 17.85,
+  "colors": [
+   "#d8d5cc",
+   "#3f7fb8",
+   "#d4664a",
+   "#f2f3f0",
+   "#aeb4bd",
+   "#4f9a3a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_Civic_01",
+  "tris": 6764,
+  "width": 18.0,
+  "height": 10.27,
+  "length": 9.32,
+  "colors": [
+   "#a97c50",
+   "#d9b183",
+   "#4a3527",
+   "#efe0c8",
+   "#b5402f",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_GlassTower_01",
+  "tris": 660,
+  "width": 5.14,
+  "height": 22.86,
+  "length": 5.14,
+  "colors": [
+   "#4f8fc4",
+   "#c7cfd8"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_GlassTower_02",
+  "tris": 3908,
+  "width": 6.14,
+  "height": 26.22,
+  "length": 6.14,
+  "colors": [
+   "#4f8fc4",
+   "#c7cfd8",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Landmark_JaneshwarGate",
+  "tris": 2802,
+  "width": 8.4,
+  "height": 7.33,
+  "length": 1.6,
+  "colors": [
+   "#8f5236",
+   "#c07a55",
+   "#d9a521",
+   "#e3bd8a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Landmark_ElephantDome",
+  "tris": 4016,
+  "width": 12.0,
+  "height": 9.34,
+  "length": 12.58,
+  "colors": [
+   "#c99a78",
+   "#e3bd8a",
+   "#d9a521",
+   "#b9a08a",
+   "#a48a74",
+   "#f3ead6"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Fountain_01",
+  "tris": 2664,
+  "width": 5.96,
+  "height": 5.66,
+  "length": 5.96,
+  "colors": [
+   "#c99560",
+   "#3f8fc4",
+   "#e3bd8a",
+   "#d6f0ff"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Bridge_CableStayed",
+  "tris": 660,
+  "width": 7.49,
+  "height": 16.11,
+  "length": 30.0,
+  "colors": [
+   "#d5d8d4",
+   "#4a4b50",
+   "#f2f3f0",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Hedge_Flowers_01",
+  "tris": 2024,
+  "width": 3.45,
+  "height": 0.84,
+  "length": 0.91,
+  "colors": [
+   "#2f7a35",
+   "#3e8e3a",
+   "#5aab3f",
+   "#e2364f",
+   "#ff6a8a",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Tree_Topiary",
+  "tris": 2344,
+  "width": 1.08,
+  "height": 2.21,
+  "length": 1.16,
+  "colors": [
+   "#b4552d",
+   "#6e4526",
+   "#2f7a35",
+   "#3e8e3a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_FlagPoles_01",
+  "tris": 792,
+  "width": 3.49,
+  "height": 6.13,
+  "length": 0.35,
+  "colors": [
+   "#8d9298",
+   "#aeb4bd",
+   "#d9a521",
+   "#2b5aa8",
+   "#f2f3f0",
+   "#1f8a5a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Guardrail_01",
+  "tris": 456,
+  "width": 6.2,
+  "height": 1.06,
+  "length": 0.17,
+  "colors": [
+   "#aeb4bd",
+   "#8d9298"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_ShaheedPath",
+  "tris": 178,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_KisanPath",
+  "tris": 178,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_ITCity",
+  "tris": 178,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_Parks",
+  "tris": 224,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_Metro",
+  "tris": 178,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sign_GomtiRiver",
+  "tris": 178,
+  "width": 4.3,
+  "height": 5.8,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Road_Straight_01",
+  "tris": 1020,
+  "width": 12.0,
+  "height": 0.11,
+  "length": 10.0,
+  "colors": [
+   "#4a4b50",
+   "#eeeeea",
+   "#424348",
+   "#55565b"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Road_Crossing_01",
+  "tris": 1164,
+  "width": 12.0,
+  "height": 0.12,
+  "length": 10.0,
+  "colors": [
+   "#4a4b50",
+   "#eeeeea",
+   "#424348",
+   "#55565b"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Divider_01",
+  "tris": 1056,
+  "width": 0.62,
+  "height": 0.58,
+  "length": 3.99,
+  "colors": [
+   "#f5c518",
+   "#15161a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Footpath_01",
+  "tris": 2464,
+  "width": 3.23,
+  "height": 0.18,
+  "length": 3.99,
+  "colors": [
+   "#c8a58a",
+   "#b98f77",
+   "#f5c518",
+   "#15161a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Hospital_Gate_01",
+  "tris": 2736,
+  "width": 9.7,
+  "height": 5.05,
+  "length": 1.3,
+  "colors": [
+   "#e9e4d6",
+   "#b0583a",
+   "#d9a521",
+   "#f4f4f0",
+   "#1558c0",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body",
+   "Gate_R",
+   "Gate_L"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Landmark_RumiDarwaza",
+  "tris": 28622,
+  "width": 32.8,
+  "height": 16.73,
+  "length": 3.15,
+  "colors": [
+   "#c99560",
+   "#e3bd8a",
+   "#8f6238",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Landmark_ClockTower",
+  "tris": 8852,
+  "width": 5.45,
+  "height": 25.22,
+  "length": 5.45,
+  "colors": [
+   "#a8432f",
+   "#e3bd8a",
+   "#15161a",
+   "#f4f4f0",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Landmark_DomedPalace",
+  "tris": 6776,
+  "width": 14.0,
+  "height": 10.48,
+  "length": 6.0,
+  "colors": [
+   "#e3bd8a",
+   "#efe0c8",
+   "#8f6238",
+   "#f4f4f0",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_HazratganjArcade",
+  "tris": 5828,
+  "width": 14.2,
+  "height": 7.82,
+  "length": 2.65,
+  "colors": [
+   "#e7b3a8",
+   "#5d3b30",
+   "#7b5446",
+   "#b9776d",
+   "#f4f4f0",
+   "#2c6e73"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_Old_01",
+  "tris": 5498,
+  "width": 6.3,
+  "height": 9.5,
+  "length": 5.32,
+  "colors": [
+   "#b0583a",
+   "#e3bd8a",
+   "#46657a",
+   "#5b7f97",
+   "#d4252c",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_Old_02",
+  "tris": 5498,
+  "width": 6.3,
+  "height": 9.5,
+  "length": 5.32,
+  "colors": [
+   "#d8c39a",
+   "#e3bd8a",
+   "#46657a",
+   "#5b7f97",
+   "#d4252c",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Building_CourtyardArch",
+  "tris": 4136,
+  "width": 5.4,
+  "height": 5.81,
+  "length": 1.14,
+  "colors": [
+   "#8f6238",
+   "#c99560",
+   "#e3bd8a",
+   "#d9a521",
+   "#15161a",
+   "#ffc04d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Tree_Gulmohar",
+  "tris": 3556,
+  "width": 6.3,
+  "height": 5.55,
+  "length": 4.27,
+  "colors": [
+   "#6e4526",
+   "#d63418",
+   "#e8431f",
+   "#ff6a1f"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Tree_Green_01",
+  "tris": 1868,
+  "width": 3.58,
+  "height": 4.55,
+  "length": 2.25,
+  "colors": [
+   "#6e4526",
+   "#2f7a35",
+   "#5aab3f",
+   "#3e8e3a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Tree_Palm",
+  "tris": 4720,
+  "width": 4.37,
+  "height": 5.42,
+  "length": 4.37,
+  "colors": [
+   "#755030",
+   "#8a6238",
+   "#2f7a35",
+   "#3e8e3a",
+   "#5aab3f",
+   "#7a4a1d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Plant_Pot_01",
+  "tris": 1472,
+  "width": 0.62,
+  "height": 0.94,
+  "length": 0.62,
+  "colors": [
+   "#b4552d",
+   "#9c4524",
+   "#2f7a35",
+   "#3e8e3a",
+   "#5aab3f",
+   "#ff9f1a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Sky_Cloud_01",
+  "tris": 400,
+  "width": 5.87,
+  "height": 2.1,
+  "length": 2.08,
+  "colors": [
+   "#ffd9c2"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Garland_Marigold",
+  "tris": 2776,
+  "width": 5.13,
+  "height": 2.81,
+  "length": 0.12,
+  "colors": [
+   "#6e4526",
+   "#ffd21f",
+   "#ff9f1a",
+   "#ff7a1a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_StreetLight_01",
+  "tris": 204,
+  "width": 2.02,
+  "height": 7.45,
+  "length": 0.42,
+  "colors": [
+   "#2b2d33",
+   "#aeb4bd",
+   "#fff3c4"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_StreetLight_Heritage",
+  "tris": 456,
+  "width": 0.72,
+  "height": 4.67,
+  "length": 0.72,
+  "colors": [
+   "#1f2a26",
+   "#ffcf66",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Electric_Pole",
+  "tris": 1088,
+  "width": 2.0,
+  "height": 8.0,
+  "length": 3.01,
+  "colors": [
+   "#8d8579",
+   "#6e4526",
+   "#2f6f6a",
+   "#15161a",
+   "#6e747c"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Traffic_Signal_01",
+  "tris": 644,
+  "width": 0.5,
+  "height": 4.88,
+  "length": 0.6,
+  "colors": [
+   "#2b2d33",
+   "#f5c518",
+   "#15161a",
+   "#aeb4bd",
+   "#ff2b2b",
+   "#ffb21a"
+  ],
+  "parts": [
+   "Body",
+   "Lamp_Red",
+   "Lamp_Amber",
+   "Lamp_Green"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_RoadSign_Gantry",
+  "tris": 1132,
+  "width": 9.75,
+  "height": 5.7,
+  "length": 0.55,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Govt_Billboard_01",
+  "tris": 782,
+  "width": 6.2,
+  "height": 6.41,
+  "length": 1.6,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#ff9933",
+   "#138808",
+   "#fff3c4"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Govt_Billboard_02",
+  "tris": 782,
+  "width": 6.2,
+  "height": 6.41,
+  "length": 1.6,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#ff9933",
+   "#138808",
+   "#fff3c4"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Govt_Billboard_03",
+  "tris": 782,
+  "width": 6.2,
+  "height": 6.41,
+  "length": 1.6,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#ff9933",
+   "#138808",
+   "#fff3c4"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Statue_Elephant",
+  "tris": 1028,
+  "width": 2.0,
+  "height": 3.12,
+  "length": 3.35,
+  "colors": [
+   "#8f6238",
+   "#e3bd8a",
+   "#d3b08a",
+   "#c49e78",
+   "#15161a",
+   "#f3ead6"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Riverfront_Railing",
+  "tris": 1708,
+  "width": 8.36,
+  "height": 1.62,
+  "length": 4.47,
+  "colors": [
+   "#3f8fc4",
+   "#8fc7e6",
+   "#c99560",
+   "#e3bd8a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Showroom_Platform",
+  "tris": 2520,
+  "width": 3.04,
+  "height": 0.27,
+  "length": 3.04,
+  "colors": [
+   "#22252c",
+   "#343843",
+   "#ffa62b",
+   "#4fd8ff",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "03_Environment",
+  "name": "ENV_Public_Board_01",
+  "tris": 138,
+  "width": 1.7,
+  "height": 2.75,
+  "length": 0.15,
+  "colors": [
+   "#6e4526"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Barrier_Police_Yellow",
+  "tris": 586,
+  "width": 1.79,
+  "height": 1.08,
+  "length": 0.55,
+  "colors": [
+   "#f2b91d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Ramp_Triangle",
+  "tris": 976,
+  "width": 2.32,
+  "height": 1.26,
+  "length": 3.05,
+  "colors": [
+   "#2b2d33",
+   "#f5c518",
+   "#15161a",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Ramp_Wood",
+  "tris": 612,
+  "width": 1.6,
+  "height": 0.81,
+  "length": 2.27,
+  "colors": [
+   "#b57d45",
+   "#a56f3b",
+   "#6e4526"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Dustbin_01",
+  "tris": 606,
+  "width": 0.65,
+  "height": 1.03,
+  "length": 0.65,
+  "colors": [
+   "#2f7a35",
+   "#1f5a27",
+   "#15161a",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Bollard_01",
+  "tris": 560,
+  "width": 0.28,
+  "height": 0.99,
+  "length": 0.28,
+  "colors": [
+   "#2b2d33",
+   "#d9a521"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Stool_01",
+  "tris": 492,
+  "width": 0.4,
+  "height": 0.47,
+  "length": 0.4,
+  "colors": [
+   "#2860b8"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Kettle_Chai",
+  "tris": 608,
+  "width": 0.36,
+  "height": 0.35,
+  "length": 0.26,
+  "colors": [
+   "#c9ccd1",
+   "#15161a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Stretcher_Yellow",
+  "tris": 1336,
+  "width": 0.72,
+  "height": 1.07,
+  "length": 1.96,
+  "colors": [
+   "#e9b41f",
+   "#aeb4bd",
+   "#15161a",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_FinishLine_Checker",
+  "tris": 960,
+  "width": 10.0,
+  "height": 0.02,
+  "length": 2.0,
+  "colors": [
+   "#f4f4f0",
+   "#15161a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Stretcher_01",
+  "tris": 1456,
+  "width": 0.72,
+  "height": 1.15,
+  "length": 2.0,
+  "colors": [
+   "#aeb4bd",
+   "#15161a",
+   "#2b2d33",
+   "#2f6fc4",
+   "#f4f4f0",
+   "#d4252c"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Oxygen_Cylinder",
+  "tris": 878,
+  "width": 0.46,
+  "height": 1.32,
+  "length": 0.41,
+  "colors": [
+   "#1e9a5a",
+   "#e8ece9",
+   "#aeb4bd",
+   "#15161a",
+   "#f4f4f0",
+   "#4cb6d6"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Medical_Kit",
+  "tris": 662,
+  "width": 0.47,
+  "height": 0.38,
+  "length": 0.24,
+  "colors": [
+   "#c8252c",
+   "#8f151b",
+   "#15161a",
+   "#aeb4bd",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Barricade_01",
+  "tris": 1574,
+  "width": 2.16,
+  "height": 1.19,
+  "length": 0.8,
+  "colors": [
+   "#f5c518",
+   "#15161a",
+   "#ff8c1a",
+   "#d4252c",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Cone_01",
+  "tris": 936,
+  "width": 0.42,
+  "height": 0.72,
+  "length": 0.42,
+  "colors": [
+   "#15161a",
+   "#ff6a13",
+   "#f4f4f0",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Ramp_Jump",
+  "tris": 1592,
+  "width": 2.42,
+  "height": 1.02,
+  "length": 3.22,
+  "colors": [
+   "#2b2d33",
+   "#15161a",
+   "#f5c518",
+   "#3b3f47"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Sign_Chevron",
+  "tris": 380,
+  "width": 0.6,
+  "height": 2.15,
+  "length": 0.4,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#15161a",
+   "#f5c518"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Sign_Hazratganj",
+  "tris": 192,
+  "width": 2.32,
+  "height": 3.01,
+  "length": 0.28,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Sign_RumiDarwaza",
+  "tris": 192,
+  "width": 2.32,
+  "height": 3.01,
+  "length": 0.28,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Sign_KGMU",
+  "tris": 192,
+  "width": 2.32,
+  "height": 3.01,
+  "length": 0.28,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Sign_Hospital",
+  "tris": 192,
+  "width": 2.32,
+  "height": 3.01,
+  "length": 0.28,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#f4f4f0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Notice_Board",
+  "tris": 102,
+  "width": 2.0,
+  "height": 2.3,
+  "length": 0.11,
+  "colors": [
+   "#6e4526"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Cart_Fruit",
+  "tris": 3216,
+  "width": 1.4,
+  "height": 2.12,
+  "length": 1.98,
+  "colors": [
+   "#6e4526",
+   "#2b2d33",
+   "#8a5a32",
+   "#ff8c1a",
+   "#d4252c",
+   "#7cbf2e"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Cart_Fruit_Open",
+  "tris": 2336,
+  "width": 1.39,
+  "height": 1.03,
+  "length": 1.8,
+  "colors": [
+   "#6e4526",
+   "#2b2d33",
+   "#8a5a32",
+   "#ff8c1a",
+   "#d4252c",
+   "#7cbf2e"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Stall_Chai",
+  "tris": 1302,
+  "width": 2.1,
+  "height": 2.35,
+  "length": 1.35,
+  "colors": [
+   "#8a5a32",
+   "#6e4526",
+   "#1e7d5a",
+   "#f4f4f0",
+   "#c9ccd1",
+   "#b8733a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Bench_01",
+  "tris": 572,
+  "width": 1.5,
+  "height": 0.91,
+  "length": 0.53,
+  "colors": [
+   "#8a5a32",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Torch",
+  "tris": 1468,
+  "width": 0.09,
+  "height": 0.09,
+  "length": 0.31,
+  "colors": [
+   "#15161a",
+   "#ffe680",
+   "#2b2d33",
+   "#d4252c",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Baton",
+  "tris": 2388,
+  "width": 0.06,
+  "height": 0.73,
+  "length": 0.06,
+  "colors": [
+   "#4a2a14",
+   "#15161a",
+   "#2b2d33",
+   "#aeb4bd"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Walkie_Talkie",
+  "tris": 600,
+  "width": 0.07,
+  "height": 0.29,
+  "length": 0.04,
+  "colors": [
+   "#15161a",
+   "#aeb4bd",
+   "#7fe0a0",
+   "#2b2d33"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Rocket_Booster",
+  "tris": 376,
+  "width": 0.26,
+  "height": 0.26,
+  "length": 1.14,
+  "colors": [
+   "#aeb4bd",
+   "#2b2d33",
+   "#d4252c",
+   "#4fd8ff",
+   "#ffd21f"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "04_Props",
+  "name": "PRP_Siren_LightBar",
+  "tris": 572,
+  "width": 1.55,
+  "height": 0.2,
+  "length": 0.28,
+  "colors": [
+   "#2b2d33",
+   "#d4252c",
+   "#f4f4f0",
+   "#1558c0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_Kick_100",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_BhaukaalDrift_200",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Coin",
+  "tris": 1500,
+  "width": 0.8,
+  "height": 0.8,
+  "length": 0.16,
+  "colors": [
+   "#e7a81b",
+   "#ffd84d",
+   "#fff1a6"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_PatientSaved",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_StuntJump_300",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_SirenWave",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_ShabashNitro",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_MetroRace",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#1558c0"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_Bhaukaal",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#c4272d"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "UI3D_Popup_Kick",
+  "tris": 452,
+  "width": 2.73,
+  "height": 2.05,
+  "length": 0.21,
+  "colors": [
+   "#15161a",
+   "#e8651a"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "FX_Confetti_01",
+  "tris": 520,
+  "width": 5.03,
+  "height": 3.58,
+  "length": 5.07,
+  "colors": [
+   "#ffd21f",
+   "#b561ff",
+   "#2ecc71",
+   "#ff8c1a",
+   "#3aa0ff",
+   "#ff3d6e"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "FX_Impact_Burst",
+  "tris": 1192,
+  "width": 2.54,
+  "height": 2.53,
+  "length": 0.22,
+  "colors": [
+   "#d4252c",
+   "#ffab19",
+   "#fff1a6"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "FX_Nitro_Ring",
+  "tris": 2048,
+  "width": 3.39,
+  "height": 3.39,
+  "length": 0.24,
+  "colors": [
+   "#ffb21a",
+   "#fff1a6",
+   "#ffd21f"
+  ],
+  "parts": [
+   "Body"
+  ]
+ },
+ {
+  "folder": "05_UI_FX",
+  "name": "FX_Dust_Puff",
+  "tris": 280,
+  "width": 1.12,
+  "height": 0.71,
+  "length": 1.16,
+  "colors": [
+   "#cbb8a4",
+   "#b9a896",
+   "#ded0bf"
+  ],
+  "parts": [
+   "Body"
+  ]
+ }
+]
